@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>嬰幼兒奶粉選購指南</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1e1a14;
+  --mid: #4a3f30;
+  --muted: #9a8a78;
+  --paper: #faf7f3;
+  --paper2: #f2ebe0;
+  --line: #e4d8c6;
+  --accent: #3a6ea8;
+  --accent2: #5b8fc4;
+  --green: #3d7a58;
+  --gold: #c47f10;
+  --red: #b03030;
+  --tag-bg: #eee8de;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Noto Sans TC',sans-serif;background:var(--paper);color:var(--ink);min-height:100vh;line-height:1.6;}
+
+/* HEADER */
+.site-header{background:var(--ink);color:#fff;padding:0;position:sticky;top:0;z-index:100;}
+.header-inner{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:13px 20px;gap:16px;flex-wrap:wrap;}
+.logo-area{display:flex;align-items:center;gap:11px;}
+.logo-mark{width:34px;height:34px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-family:'Noto Serif TC',serif;font-weight:900;font-size:14px;color:#fff;flex-shrink:0;}
+.logo-text{font-family:'Noto Serif TC',serif;font-size:16px;font-weight:700;color:#fff;line-height:1.25;}
+.logo-text small{font-size:10px;font-weight:400;color:#bbb;display:block;letter-spacing:.5px;}
+.nav-pills{display:flex;gap:4px;}
+.nav-pill{padding:7px 15px;border-radius:20px;border:none;font-size:12px;font-weight:700;cursor:pointer;background:rgba(255,255,255,0.1);color:#ccc;transition:all .2s;font-family:'Noto Sans TC',sans-serif;}
+.nav-pill:hover{background:rgba(255,255,255,0.2);color:#fff;}
+.nav-pill.active{background:var(--accent);color:#fff;}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,#1a1a2e 0%,#16213e 55%,#1e2a4a 100%);color:#fff;padding:48px 20px 40px;text-align:center;position:relative;overflow:hidden;}
+.hero::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 65% 45%,rgba(58,110,168,.3) 0%,transparent 65%);pointer-events:none;}
+.hero-inner{position:relative;z-index:1;max-width:680px;margin:0 auto;}
+.hero-badge{display:inline-block;background:var(--accent);color:#fff;font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;padding:5px 14px;border-radius:3px;margin-bottom:18px;}
+.hero h1{font-family:'Noto Serif TC',serif;font-size:clamp(24px,5vw,40px);font-weight:900;line-height:1.2;margin-bottom:14px;}
+.hero h1 em{color:#7fb3e0;font-style:normal;}
+.hero p{font-size:14px;color:#b8c8d8;font-weight:300;line-height:1.9;}
+.hero-note{margin-top:20px;display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:8px;padding:10px 16px;font-size:12px;color:#c8d8e8;}
+
+/* MAIN */
+main{max-width:1080px;margin:0 auto;padding:32px 16px 80px;}
+.section{display:none;}
+.section.active{display:block;}
+
+/* SEC HEAD */
+.sec-head{margin-bottom:26px;}
+.sec-head h2{font-family:'Noto Serif TC',serif;font-size:21px;font-weight:900;color:var(--ink);border-left:4px solid var(--accent);padding-left:12px;margin-bottom:5px;}
+.sec-head p{font-size:13px;color:var(--muted);font-weight:300;}
+
+/* FLOW INTRO */
+.flow-intro{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:22px;margin-bottom:28px;}
+.flow-intro-title{font-weight:700;font-size:14px;color:var(--ink);margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+.flow-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;}
+.flow-step{background:var(--paper2);border-radius:10px;padding:14px;border:1px solid var(--line);text-align:center;}
+.flow-step-num{width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 7px;}
+.flow-step-title{font-size:13px;font-weight:700;color:var(--ink);margin-bottom:3px;}
+.flow-step-desc{font-size:11px;color:var(--muted);line-height:1.5;}
+
+/* QUESTION CARDS */
+.decision-tree{max-width:660px;margin:0 auto;}
+.q-card{background:#fff;border-radius:16px;border:2px solid var(--line);padding:26px 26px 22px;margin-bottom:18px;animation:fadeIn .3s ease;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+.q-step-label{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:9px;}
+.q-title{font-family:'Noto Serif TC',serif;font-size:19px;font-weight:700;color:var(--ink);margin-bottom:6px;line-height:1.3;}
+.q-subtitle{font-size:13px;color:var(--muted);margin-bottom:20px;font-weight:300;line-height:1.7;}
+.q-options{display:grid;gap:9px;}
+.q-option{display:flex;align-items:flex-start;gap:13px;padding:14px 16px;border-radius:11px;border:2px solid var(--line);background:#fff;cursor:pointer;transition:all .2s;text-align:left;width:100%;font-family:'Noto Sans TC',sans-serif;}
+.q-option:hover{border-color:var(--accent2);background:#f5f8fc;transform:translateX(2px);}
+.q-opt-icon{font-size:21px;flex-shrink:0;margin-top:1px;}
+.q-opt-title{font-size:14px;font-weight:700;color:var(--ink);margin-bottom:3px;}
+.q-opt-desc{font-size:12px;color:var(--muted);font-weight:300;line-height:1.5;}
+
+/* BREADCRUMB */
+.breadcrumb{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:18px;font-size:12px;color:var(--muted);}
+.breadcrumb span{background:var(--paper2);padding:4px 10px;border-radius:6px;font-weight:500;}
+.breadcrumb span.active{background:var(--accent);color:#fff;}
+
+/* RESULT */
+.result-container{animation:fadeIn .4s ease;}
+.result-header{background:linear-gradient(135deg,#1a2540,#1e3050);color:#fff;border-radius:16px 16px 0 0;padding:26px;}
+.result-tag{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#7fb3e0;margin-bottom:8px;}
+.result-headline{font-family:'Noto Serif TC',serif;font-size:21px;font-weight:900;margin-bottom:8px;line-height:1.3;}
+.result-desc{font-size:13px;color:#c0d0e0;font-weight:300;line-height:1.8;}
+.result-body{background:#fff;border-radius:0 0 16px 16px;border:2px solid #1e3050;border-top:none;padding:22px;margin-bottom:22px;}
+.rec-brands-title{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:12px;display:flex;align-items:center;gap:8px;}
+.rec-brands-title::after{content:'';flex:1;height:1px;background:var(--line);}
+.brand-list{display:grid;gap:10px;margin-bottom:20px;}
+.brand-card{display:flex;align-items:flex-start;gap:13px;background:var(--paper2);border-radius:11px;padding:13px 15px;border:1px solid var(--line);}
+.brand-rank{width:26px;height:26px;border-radius:6px;font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.brand-rank.r1{background:var(--accent);color:#fff;}
+.brand-rank.r2{background:var(--accent2);color:#fff;}
+.brand-rank.r3{background:var(--gold);color:#fff;}
+.brand-rank.r4{background:var(--muted);color:#fff;}
+.brand-name{font-size:14px;font-weight:700;color:var(--ink);margin-bottom:2px;}
+.brand-sub{font-size:12px;color:var(--muted);margin-bottom:5px;font-weight:300;}
+.brand-tags{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:3px;}
+.brand-tag{font-size:10px;font-weight:700;padding:2px 8px;border-radius:4px;}
+.brand-note{font-size:11px;color:var(--muted);line-height:1.4;}
+
+/* INFO BOXES */
+.info-box{border-radius:10px;padding:14px 16px;margin-bottom:14px;font-size:13px;line-height:1.7;}
+.info-box.warn{background:#fff7f5;border:1.5px solid #f0c0a8;color:var(--mid);}
+.info-box.tip{background:#f2f8f4;border:1.5px solid #a8d4b4;color:#2d5a3d;}
+.info-box.note{background:var(--paper2);border:1.5px solid var(--line);color:var(--mid);}
+.info-box strong{color:var(--ink);font-weight:700;}
+
+/* RESTART */
+.restart-btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;background:var(--ink);color:#fff;border:none;border-radius:11px;font-size:14px;font-weight:700;cursor:pointer;width:100%;margin-top:6px;transition:all .2s;font-family:'Noto Sans TC',sans-serif;}
+.restart-btn:hover{background:var(--accent);}
+
+/* BRANDS DB */
+.brands-filter{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px;}
+.f-btn{padding:7px 15px;border-radius:20px;border:2px solid var(--line);background:#fff;font-size:12px;font-weight:700;color:var(--muted);cursor:pointer;transition:all .2s;font-family:'Noto Sans TC',sans-serif;}
+.f-btn:hover,.f-btn.active{background:var(--accent);border-color:var(--accent);color:#fff;}
+.brands-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:15px;}
+.db-card{background:#fff;border-radius:14px;overflow:hidden;border:1.5px solid var(--line);transition:all .2s;}
+.db-card:hover{box-shadow:0 7px 22px rgba(30,26,20,.09);transform:translateY(-2px);}
+.db-card-head{padding:16px 17px 12px;border-bottom:1px solid var(--paper2);}
+.db-brand-row{display:flex;align-items:center;gap:10px;margin-bottom:9px;}
+.db-brand-logo{width:38px;height:38px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-family:'Noto Serif TC',serif;font-weight:900;font-size:14px;flex-shrink:0;}
+.db-brand-label{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);}
+.db-product-name{font-size:14px;font-weight:700;color:var(--ink);line-height:1.3;}
+.db-tags{display:flex;flex-wrap:wrap;gap:4px;}
+.db-tag{font-size:10px;font-weight:700;padding:2px 8px;border-radius:5px;}
+.db-card-body{padding:13px 17px 16px;}
+.db-sec-label{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-bottom:5px;}
+.db-selling{font-size:13px;color:var(--mid);line-height:1.65;font-weight:300;margin-bottom:12px;}
+.db-key-points{display:grid;gap:5px;margin-bottom:12px;}
+.db-key-point{display:flex;gap:7px;align-items:flex-start;font-size:12px;color:var(--mid);line-height:1.5;}
+.db-key-icon{flex-shrink:0;margin-top:1px;}
+.db-price-row{display:flex;align-items:center;justify-content:space-between;margin-top:10px;}
+.db-price{font-size:16px;font-weight:900;color:var(--accent);}
+.db-price small{font-size:10px;font-weight:400;color:var(--muted);}
+.db-tier{font-size:10px;font-weight:700;padding:3px 9px;border-radius:8px;}
+
+/* KNOWLEDGE */
+.know-cats{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:18px;}
+.know-cat{padding:7px 15px;border-radius:20px;border:2px solid var(--line);background:#fff;font-size:12px;font-weight:700;color:var(--muted);cursor:pointer;transition:all .2s;font-family:'Noto Sans TC',sans-serif;}
+.know-cat:hover,.know-cat.active{background:var(--ink);border-color:var(--ink);color:#fff;}
+.know-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:13px;}
+.know-card{background:#fff;border-radius:13px;border:1.5px solid var(--line);overflow:hidden;cursor:pointer;transition:all .2s;}
+.know-card:hover{box-shadow:0 5px 16px rgba(30,26,20,.07);}
+.know-card.open{border-color:var(--accent);}
+.know-head{padding:15px 17px;display:flex;align-items:center;gap:11px;}
+.know-icon{width:36px;height:36px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0;}
+.know-title{flex:1;font-size:13px;font-weight:700;color:var(--ink);}
+.know-cat-badge{font-size:10px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap;}
+.know-arrow{color:var(--muted);font-size:10px;transition:transform .2s;margin-left:6px;}
+.know-card.open .know-arrow{transform:rotate(180deg);}
+.know-detail{display:none;padding:0 17px 15px;border-top:1px solid var(--paper2);padding-top:13px;}
+.know-card.open .know-detail{display:block;}
+.know-body{font-size:13px;color:var(--mid);line-height:1.8;font-weight:300;margin-bottom:10px;}
+.know-chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px;}
+.know-chip{font-size:11px;padding:3px 9px;border-radius:5px;font-weight:700;}
+
+/* FOOTER */
+footer{background:var(--ink);color:#777;text-align:center;padding:22px;font-size:12px;line-height:1.8;}
+
+/* SCROLLBAR */
+::-webkit-scrollbar{width:5px;height:5px;}
+::-webkit-scrollbar-track{background:var(--paper);}
+::-webkit-scrollbar-thumb{background:var(--line);border-radius:3px;}
+
+@media(max-width:600px){
+  .brands-grid{grid-template-columns:1fr;}
+  .know-grid{grid-template-columns:1fr;}
+  .flow-steps{grid-template-columns:1fr 1fr;}
+  .header-inner{flex-wrap:wrap;}
+  .nav-pills{width:100%;}
+  .nav-pill{flex:1;text-align:center;}
+  main{padding:18px 12px 56px;}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo-area">
+      <div class="logo-mark">奶</div>
+      <div class="logo-text">
+        嬰幼兒奶粉選購指南
+        <small>決策工具 · 品牌資料庫 · 成份知識</small>
+      </div>
+    </div>
+    <nav class="nav-pills">
+      <button class="nav-pill active" onclick="switchSection('decision',this)">🧭 決策工具</button>
+      <button class="nav-pill" onclick="switchSection('brands',this)">📋 品牌資料</button>
+      <button class="nav-pill" onclick="switchSection('knowledge',this)">🔬 成份知識</button>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">嬰幼兒奶粉選購指南</div>
+    <h1>從寶寶的<em>實際狀況</em>出發<br>找到最適合的配方奶</h1>
+    <p>依照症狀與需求逐步引導，幫助新手父母<br>跳過行銷話術、做出有根據的選擇</p>
+    <div class="hero-note">⚠️ 配方奶是母乳的補充替代，能親餵請優先選擇母乳</div>
+  </div>
+</div>
+
+<main>
+
+<!-- ══════════ DECISION ══════════ -->
+<div class="section active" id="section-decision">
+  <div class="sec-head">
+    <h2>奶粉決策工具</h2>
+    <p>回答 3–4 個問題，依寶寶的狀況找到適合的配方方向</p>
+  </div>
+  <div class="flow-intro">
+    <div class="flow-intro-title">📌 使用方式</div>
+    <div class="flow-steps">
+      <div class="flow-step"><div class="flow-step-num">1</div><div class="flow-step-title">選擇年齡段</div><div class="flow-step-desc">0–12個月或1歲以上，需求不同</div></div>
+      <div class="flow-step"><div class="flow-step-num">2</div><div class="flow-step-title">描述狀況</div><div class="flow-step-desc">有無脹氣、便秘、過敏或其他需求</div></div>
+      <div class="flow-step"><div class="flow-step-num">3</div><div class="flow-step-title">細化問題</div><div class="flow-step-desc">進一步確認方向與優先考量</div></div>
+      <div class="flow-step"><div class="flow-step-num">4</div><div class="flow-step-title">查看推薦</div><div class="flow-step-desc">配方類型建議 + 品牌參考 + 注意事項</div></div>
+    </div>
+  </div>
+  <div class="decision-tree" id="decision-tree"></div>
+</div>
+
+<!-- ══════════ BRANDS ══════════ -->
+<div class="section" id="section-brands">
+  <div class="sec-head">
+    <h2>品牌資料庫</h2>
+    <p>各品牌主要特色、適用情境與選購注意事項整理</p>
+  </div>
+  <div class="brands-filter">
+    <button class="f-btn active" data-filter="all" onclick="filterBrands(this)">全部</button>
+    <button class="f-btn" data-filter="general" onclick="filterBrands(this)">一般配方</button>
+    <button class="f-btn" data-filter="hydrolyzed" onclick="filterBrands(this)">水解配方</button>
+    <button class="f-btn" data-filter="a2" onclick="filterBrands(this)">A2牛配方</button>
+    <button class="f-btn" data-filter="goat" onclick="filterBrands(this)">羊奶配方</button>
+    <button class="f-btn" data-filter="stage1" onclick="filterBrands(this)">0–1歲</button>
+    <button class="f-btn" data-filter="stage3" onclick="filterBrands(this)">1歲以上</button>
+  </div>
+  <div class="brands-grid" id="brands-grid"></div>
+</div>
+
+<!-- ══════════ KNOWLEDGE ══════════ -->
+<div class="section" id="section-knowledge">
+  <div class="sec-head">
+    <h2>成份知識庫</h2>
+    <p>看懂奶粉成份標示，了解各成份的作用與選購考量</p>
+  </div>
+  <div class="know-cats" id="know-cats"></div>
+  <div class="know-grid" id="know-grid"></div>
+</div>
+
+</main>
+
+<footer>
+  <div>本工具僅供參考，不構成醫療建議。若寶寶有嚴重過敏或腸胃問題，請諮詢兒科醫師。</div>
+  <div style="margin-top:4px;color:#555">價格資訊為台灣市場參考區間，實際售價依通路而異</div>
+</footer>
+
+<script>
+// ══════════════════════════════════════
+// KNOWLEDGE DATA
+// ══════════════════════════════════════
+const KNOWLEDGE = [
+  {
+    id:'protein-types', cat:'蛋白質類型', icon:'🥛', bg:'#e8f0fa',
+    name:'蛋白質的三種類型',
+    catColor:'#2e5f8a', catBg:'#deedf8',
+    body:'嬰兒配方奶的蛋白質大致分三類：\n①一般配方（完整蛋白）：最常見，適合多數健康寶寶。\n②部分水解／深度水解：將大分子蛋白切割成小分子，降低過敏原，腸胃負擔較小；口感偏苦，接受度因人而異。\n③A2牛配方：A2型酪蛋白比A1型更接近人乳，對部分腸胃敏感的寶寶較溫和，低敏程度介於一般奶與水解之間。',
+    warn:'水解奶粉口感較差，部分寶寶可能產生厭奶。建議先確認原因再換配方，而非直接升級到最貴的水解系列。',
+    tip:'輕微腸胃不適可先嘗試A2配方，效果不佳再考慮部分水解；嚴重過敏應遵醫囑選用深度水解臨床配方。',
+    chips:['一般配方','水解配方','A2牛配方'], chipColor:'#2e5f8a', chipBg:'#deedf8'
+  },
+  {
+    id:'goat', cat:'蛋白質類型', icon:'🐐', bg:'#fef6e4',
+    name:'羊奶配方與純羊奶的差異',
+    catColor:'#c47f10', catBg:'#faecd0',
+    body:'羊奶蛋白質的α-S1酪蛋白含量低於牛奶，脂肪球天然較細緻，部分研究認為比一般牛奶配方更易消化。然而，台灣市售「配方羊奶」種類繁多，有些第一原料仍是牛奶蛋白，只是添加少量羊奶成分，與「純羊奶配方」差異很大。',
+    warn:'購買前務必查看成分表，若對牛奶蛋白過敏，需確認第一原料為「山羊乳粉」或「山羊全脂乳粉」，否則換羊奶配方無效。',
+    tip:'純羊奶配方（如卡洛塔妮）與「添加羊奶成分的牛奶配方」完全不同，不可混淆。',
+    chips:['純羊奶配方','易消化','查清乳源'], chipColor:'#c47f10', chipBg:'#faecd0'
+  },
+  {
+    id:'hmo', cat:'關鍵成份', icon:'🌟', bg:'#f0ecfa',
+    name:'HMO 母乳寡糖',
+    catColor:'#6b4a8a', catBg:'#e8e0f4',
+    body:'母乳中天然存在的寡醣結構。功能包含：促進腸道益生菌生長、幫助建立健康菌叢、調整體質與提升保護力。近年各大廠牌已普遍加入，2\'-FL HMO是目前研究最豐富的類型。\n不同奶粉的HMO含量差異較大，價格通常也反映HMO含量多寡與種類數量。',
+    tip:'比較HMO含量時，看「每份（每次沖泡量）」的毫克數比「每100g」更能反映實際攝取量。',
+    chips:['調整體質','腸道菌叢','母乳銜接'], chipColor:'#6b4a8a', chipBg:'#e8e0f4'
+  },
+  {
+    id:'gsmo', cat:'關鍵成份', icon:'🧠', bg:'#fef6e4',
+    name:'神經節苷脂（gsMO）',
+    catColor:'#c47f10', catBg:'#faecd0',
+    body:'存在於母乳及腦部神經組織中的脂質成分，對神經細胞膜的發育與突觸連結有重要功能，與學習力和記憶力發展相關。部分品牌以此作為主要配方特色，強調對神經發育的支持。',
+    tip:'神經節苷脂這個成分目前已有多個品牌跟進添加，選購時可同時比較DHA與磷脂質群的整體含量。',
+    chips:['腦部發育','神經系統','學習力'], chipColor:'#c47f10', chipBg:'#faecd0'
+  },
+  {
+    id:'sn2', cat:'關鍵成份', icon:'🔬', bg:'#e8f4fd',
+    name:'sn-2 OPO（結構化脂肪）',
+    catColor:'#2e5f8a', catBg:'#deedf8',
+    body:'母乳脂肪中棕櫚酸特殊地佔據甘油三酯的sn-2位置。一般植物油配方（sn-1、sn-3位置的棕櫚酸）在腸道消化時易與鈣結合形成不溶性的「鈣皂」，導致便便偏硬並影響鈣質吸收。sn-2 OPO配方仿造母乳脂肪結構，可改善便秘並提升鈣的吸收率。',
+    tip:'便便偏硬或有便秘問題的寶寶，選含OPO（sn-2棕櫚酸）的配方是有科學依據的選擇。',
+    chips:['軟化便便','提升鈣吸收','仿母乳脂肪'], chipColor:'#2e5f8a', chipBg:'#deedf8'
+  },
+  {
+    id:'mfgm', cat:'關鍵成份', icon:'💎', bg:'#e8f4fd',
+    name:'MFGM 乳脂球膜',
+    catColor:'#2e5f8a', catBg:'#deedf8',
+    body:'牛乳脂肪球外層的膜狀結構，富含磷脂質（包含神經鞘磷脂）、醣蛋白等活性成分。有多項研究顯示對幼兒的認知發展、語言能力及神經髓鞘化有正面影響。部分品牌在奶粉中添加濃縮乳清蛋白來帶入MFGM。',
+    chips:['認知發展','神經髓鞘化','磷脂質群'], chipColor:'#2e5f8a', chipBg:'#deedf8'
+  },
+  {
+    id:'lactoferrin', cat:'關鍵成份', icon:'🛡️', bg:'#f0f8f4',
+    name:'乳鐵蛋白',
+    catColor:'#3d7a58', catBg:'#d8f0e4',
+    body:'母乳中的天然糖蛋白，具抗菌、抗病毒及調節免疫的功能。可抑制有害菌（搶奪細菌所需鐵質）、促進腸道益生菌生長、強化黏膜免疫屏障。對於開始接觸外界、進入集體生活的寶寶（入托、入幼兒園）特別有幫助。',
+    tip:'選擇含乳鐵蛋白奶粉時可比較每份的含量（mg）。部分成長奶粉的乳鐵蛋白含量遠高於同類，值得比較。',
+    chips:['抗菌抗病毒','免疫調節','腸道保護'], chipColor:'#3d7a58', chipBg:'#d8f0e4'
+  },
+  {
+    id:'probiotics', cat:'關鍵成份', icon:'🦠', bg:'#f0f8f4',
+    name:'益生菌與益生元',
+    catColor:'#3d7a58', catBg:'#d8f0e4',
+    body:'益生菌（如羅伊氏菌、比菲德氏菌）是直接添加的活性菌種，幫助建立腸道菌叢、增強免疫。益生元（如GOS半乳寡糖、FOS果寡糖）是益生菌的「食物」，讓有益菌更容易在腸道中存活繁殖。兩者搭配效果最佳。\n注意：熱水沖泡（建議70°C以上）會降低益生菌活性，但附著在蛋白質上的菌體不會完全死亡，仍有一定效果。',
+    warn:'GOS含量高的奶粉（如部分高端牛奶配方）可能造成部分寶寶頻繁放屁或軟便，腸道敏感寶寶需留意。',
+    tip:'若想補充益生菌且在意活菌數，另外補充益生菌滴劑（睡前口腔滴入）通常比喝奶粉中的益生菌存活率更高。',
+    chips:['腸道菌叢','免疫調節','消化健康'], chipColor:'#3d7a58', chipBg:'#d8f0e4'
+  },
+  {
+    id:'dha', cat:'關鍵成份', icon:'🧬', bg:'#f0ecfa',
+    name:'DHA 與 ARA',
+    catColor:'#6b4a8a', catBg:'#e8e0f4',
+    body:'DHA（二十二碳六烯酸）是Omega-3脂肪酸，是視網膜和腦神經的重要結構成分，對視力發育與神經系統發展至關重要。ARA（花生四烯酸）是Omega-6脂肪酸，與DHA協同促進腦部與視力發育。\nDHA來源分兩種：魚油（最常見，可能略有腥味）和海藻萃取（植物性，純度高、無腥味）。',
+    tip:'比較DHA時注意每100ml沖泡液的含量，而非每100g奶粉的含量，後者容易混淆不同沖泡比例的產品。',
+    chips:['視力發育','腦部發育','神經系統'], chipColor:'#6b4a8a', chipBg:'#e8e0f4'
+  },
+  {
+    id:'sugar', cat:'成份警示', icon:'⚠️', bg:'#fff4f2',
+    name:'添加糖類：蔗糖與果糖',
+    catColor:'#b03030', catBg:'#fce8e8',
+    body:'乳糖是嬰幼兒配方奶的天然糖分來源，國際食品法典（Codex）認定乳糖是1–3歲幼兒最適合的醣類來源。然而部分廠商為提升口感、降低成本，會添加蔗糖（甜度是乳糖3倍）或果糖（甜度是乳糖5倍）。長期攝取高甜度奶粉可能養成嗜甜習慣並增加蛀牙風險。',
+    warn:'歐盟法規禁止幼兒配方奶以玉米糖漿代替乳糖。選購時可查看成分表，確認是否含有蔗糖、果糖等添加糖。',
+    chips:['注意添加糖','看成分表','影響口味偏好'], chipColor:'#b03030', chipBg:'#fce8e8'
+  },
+  {
+    id:'switch', cat:'換奶知識', icon:'🔄', bg:'#fef6e4',
+    name:'換奶的三種方式',
+    catColor:'#c47f10', catBg:'#faecd0',
+    body:'換奶方式應依情況選擇，不是每次都需要「一匙一匙慢慢換」：\n①緊急狀況（腹瀉、嚴重嘔吐、就醫後建議換奶）：直接換，目的是立即減輕腸胃刺激。恢復後換回原奶粉時，再採逐步換法以確認腸道已穩定。\n②健康狀態、想換口味或品牌：直接換即可，健康寶寶腸胃適應力足夠。\n③從水解換回一般配方（試敏）：建議逐步混奶，觀察腸胃是否能適應完整蛋白質，確認過敏症狀已緩解。',
+    tip:'逐步換奶時需注意兩種奶粉的沖泡比例不同（每匙克數、需水量），混奶要重新計算，才不會濃度跑掉。',
+    chips:['緊急直換','健康直換','水解試敏換'], chipColor:'#c47f10', chipBg:'#faecd0'
+  },
+  {
+    id:'age1yr', cat:'換奶知識', icon:'👶', bg:'#f0f8f4',
+    name:'1歲後要不要換奶？',
+    catColor:'#3d7a58', catBg:'#d8f0e4',
+    body:'1歲後，奶粉從「主食」變成「輔助營養來源」，此時奶水的角色應逐漸由均衡的副食品來承擔。選擇取決於副食品的攝取狀況：\n●副食品均衡豐富 → 可換全脂奶粉（如豐力富、克寧）甚至鮮乳，不必仰賴成長配方奶的完整配方。\n●副食品攝取不足 → 繼續選有完整維生素礦物質的成長配方奶（3號），確保基礎營養覆蓋。',
+    warn:'不可使用「高鈣全家人」取代幼兒奶粉——那是針對成人設計的配方，鈣磷比例不適合幼兒。亦要確認是純鮮乳，而非保久乳或調味乳。',
+    chips:['副食品充足可換鮮奶','不足繼續3號','禁高鈣全家人'], chipColor:'#3d7a58', chipBg:'#d8f0e4'
+  },
+];
+
+const KNOW_CATS = ['全部','蛋白質類型','關鍵成份','成份警示','換奶知識'];
+
+// ══════════════════════════════════════
+// BRANDS DATA
+// ══════════════════════════════════════
+const BRANDS = [
+  {
+    id:'qifu3', brand:'惠氏啟賦', product:'啟賦3（藍罐）',
+    logo:'啟', logoBg:'#1a3a6c', logoColor:'#fff',
+    stage:'stage3', type:'general',
+    price:1580, unit:'900g', tier:'premium',
+    tags:['神經節苷脂gsMO','高DHA','sn-2乳脂'],
+    tagColors:[{bg:'#faecd0',c:'#c47f10'},{bg:'#faecd0',c:'#c47f10'},{bg:'#deedf8',c:'#2e5f8a'}],
+    selling:'主打神經節苷脂（gsMO）+ 高DHA + sn-2乳脂保護球 + 母乳寡糖，全方位兼顧腸胃、學習、保護與成長。',
+    keyPoints:[
+      {icon:'🧠', text:'gsMO神經節苷脂含量高，支持神經發育與學習力'},
+      {icon:'🔬', text:'sn-2 OPO仿母乳脂肪結構，幫助鈣質吸收，軟化便便'},
+      {icon:'🌟', text:'含母乳寡糖，母乳銜接導向配方'},
+    ],
+    note:'價格在市場高端，適合預算充足且希望一罐涵蓋多重功能的家庭。',
+    channels:'全台藥局、婦嬰店、Costco',
+  },
+  {
+    id:'qifu-hydro', brand:'惠氏啟賦', product:'啟賦水解3',
+    logo:'啟', logoBg:'#1a3a6c', logoColor:'#fff',
+    stage:'stage3', type:'hydrolyzed',
+    price:1780, unit:'900g', tier:'premium',
+    tags:['水解蛋白','高DHA','sn-2'],
+    tagColors:[{bg:'#deedf8',c:'#2e5f8a'},{bg:'#faecd0',c:'#c47f10'},{bg:'#deedf8',c:'#2e5f8a'}],
+    selling:'水解蛋白配方，同時保有高DHA與sn-2，適合對蛋白質敏感但仍追求益智配方的寶寶。',
+    keyPoints:[
+      {icon:'💧', text:'水解蛋白減少過敏原，腸胃較好吸收'},
+      {icon:'🧠', text:'DHA含量高，即使是水解配方仍保有益智成份'},
+      {icon:'🔬', text:'sn-2 OPO幫助鈣吸收與軟化便便'},
+    ],
+    note:'水解配方中價格較高，適合有腸胃敏感問題又不想犧牲益智成份的家庭。',
+    channels:'全台藥局、婦嬰店',
+  },
+  {
+    id:'aptamil', brand:'愛他美 Aptamil', product:'愛他美 白金版（各段）',
+    logo:'A', logoBg:'#005eb8', logoColor:'#fff',
+    stage:'stage1', type:'general',
+    price:1680, unit:'800g', tier:'premium',
+    tags:['高GOS益生元','雙益生元','高DHA'],
+    tagColors:[{bg:'#e8e0f4',c:'#6b4a8a'},{bg:'#d8f0e4',c:'#3d7a58'},{bg:'#faecd0',c:'#c47f10'}],
+    selling:'以高含量GOS半乳寡糖為核心配方特色，搭配益生菌養好腸道環境，DHA含量屬市場前段。',
+    keyPoints:[
+      {icon:'🌱', text:'GOS高含量，在腸道保留水分促進蠕動、軟化便便'},
+      {icon:'🦠', text:'GOS+益生菌雙重作用，建立良好腸道菌叢'},
+      {icon:'🧠', text:'DHA含量在一般配方中屬高水平'},
+    ],
+    note:'注意：GOS含量高，部分寶寶可能出現頻繁放屁或軟便，腸道敏感者需觀察。',
+    channels:'屈臣氏、Costco、媽咪愛',
+  },
+  {
+    id:'nengen-hydro', brand:'雀巢能恩', product:'能恩水解系列',
+    logo:'恩', logoBg:'#c41c1c', logoColor:'#fff',
+    stage:'stage1', type:'hydrolyzed',
+    price:950, unit:'800g', tier:'mid',
+    tags:['德國水解技術','臨床推薦','醫院常用'],
+    tagColors:[{bg:'#deedf8',c:'#2e5f8a'},{bg:'#d8f0e4',c:'#3d7a58'},{bg:'#fce8e8',c:'#b03030'}],
+    selling:'採用德國技術的水解配方，強調臨床安全、低敏，是醫院常見推薦品牌。能恩水解系列各款差異主要在益生菌種類與HMO添加。',
+    keyPoints:[
+      {icon:'🏥', text:'臨床安全導向，醫師處方常見選擇'},
+      {icon:'🔬', text:'德國成熟水解技術，過敏原移除效果穩定'},
+      {icon:'📊', text:'全護（HMO+羅伊氏菌）> 茁悅（低乳糖）> 寶兒（益生菌）> 基本水解'},
+    ],
+    note:'系列各款差異不大，主要是益生菌種類和乳糖量的調整，可依需求選擇，不必一定買最貴款。',
+    channels:'全台藥局（醫院通路為主）',
+  },
+  {
+    id:'nengen-a2', brand:'雀巢能恩', product:'能恩極選（A2牛）',
+    logo:'恩', logoBg:'#c41c1c', logoColor:'#fff',
+    stage:'stage1', type:'a2',
+    price:1280, unit:'800g', tier:'mid',
+    tags:['A2牛低敏','檸檬酸鈣','介於水解與一般奶'],
+    tagColors:[{bg:'#d8f0e4',c:'#3d7a58'},{bg:'#deedf8',c:'#2e5f8a'},{bg:'#e8e0f4',c:'#6b4a8a'}],
+    selling:'A2牛配方，低敏程度介於水解和一般奶之間；添加檸檬酸鈣，提升鈣質吸收率。',
+    keyPoints:[
+      {icon:'🐄', text:'A2型酪蛋白，減少部分蛋白質敏感問題'},
+      {icon:'🦴', text:'檸檬酸鈣比碳酸鈣更易吸收，有助骨骼發育'},
+      {icon:'⚖️', text:'低敏效果介於水解與一般奶之間，是過渡選擇'},
+    ],
+    note:'嘗試A2配方是在一般奶不適應後、進入水解前的合理中間步驟。',
+    channels:'全台藥局、婦嬰店',
+  },
+  {
+    id:'s26', brand:'惠氏S-26', product:'S-26 金幼兒樂3 / 資兒樂3',
+    logo:'S', logoBg:'#d4a800', logoColor:'#1a1208',
+    stage:'stage3', type:'general',
+    price:980, unit:'900g', tier:'mid',
+    tags:['S-HMO唾液酸','高DHA','紐澳乳源'],
+    tagColors:[{bg:'#e8e0f4',c:'#6b4a8a'},{bg:'#faecd0',c:'#c47f10'},{bg:'#d8f0e4',c:'#3d7a58'}],
+    selling:'母乳寡糖採用S-HMO（含唾液酸成分，與腦部神經發育相關），DHA含量高，乳源來自紐西蘭、澳洲。',
+    keyPoints:[
+      {icon:'🌟', text:'S-HMO母乳寡糖含唾液酸，腦神經發育相關'},
+      {icon:'🧠', text:'DHA含量屬市場高水平'},
+      {icon:'📝', text:'金幼兒樂、資兒樂、惠兒樂三款成分幾乎相同'},
+    ],
+    note:'三款同系列成分差異極小，無需因名稱不同而糾結或付出不同價格。',
+    channels:'全台藥局、婦嬰店',
+  },
+  {
+    id:'meiji', brand:'明治', product:'明治 Step 1號 / 3號',
+    logo:'明', logoBg:'#0055b3', logoColor:'#fff',
+    stage:'stage1', type:'general',
+    price:760, unit:'800g', tier:'budget',
+    tags:['日本製造','Q貝便攜','均衡配方'],
+    tagColors:[{bg:'#deedf8',c:'#2e5f8a'},{bg:'#faecd0',c:'#c47f10'},{bg:'#d8f0e4',c:'#3d7a58'}],
+    selling:'日本製造，品管嚴格，提供基礎均衡的DHA、鈣磷配方。獨家Q貝（方塊奶粉）設計適合外出攜帶。',
+    keyPoints:[
+      {icon:'🇯🇵', text:'日本原裝製造，品管標準嚴格'},
+      {icon:'📦', text:'Q貝方塊設計，外出攜帶免量匙最便利'},
+      {icon:'⚖️', text:'均衡基礎配方，鈣磷比例合理'},
+    ],
+    note:'價格親民，適合作為日常主食或外出備用。成分雖無特定單項超高含量，但整體均衡。',
+    channels:'全聯、大潤發、家樂福、藥局',
+  },
+  {
+    id:'linbeer', brand:'南陽林貝兒', product:'林貝兒水解系列',
+    logo:'林', logoBg:'#3d5a3e', logoColor:'#fff',
+    stage:'stage1', type:'hydrolyzed',
+    price:1480, unit:'800g', tier:'premium',
+    tags:['韓國品牌','親水性強','廣度配方'],
+    tagColors:[{bg:'#d8f0e4',c:'#3d7a58'},{bg:'#deedf8',c:'#2e5f8a'},{bg:'#faecd0',c:'#c47f10'}],
+    selling:'韓國南陽集團旗下品牌，水解製程技術先進，強調親水性與母乳銜接能力；成份添加多元廣泛，而非追求單一成份高含量。',
+    keyPoints:[
+      {icon:'💧', text:'親水性強，溶解均勻，減少氣泡'},
+      {icon:'🔬', text:'水解技術成熟，過敏原移除效果佳'},
+      {icon:'🌿', text:'配方成分種類廣，整體均衡而非偏重單項'},
+    ],
+    note:'適合從母乳轉換配方奶，或需要水解配方同時追求母乳接近度的寶寶。',
+    channels:'媽咪愛、婦嬰店、部分藥局',
+  },
+  {
+    id:'jinbq', brand:'佑爾康金貝親', product:'金貝親系列',
+    logo:'金', logoBg:'#8a6200', logoColor:'#fff',
+    stage:'stage1', type:'general',
+    price:1050, unit:'900g', tier:'mid',
+    tags:['sn-2 OPO','乳鐵蛋白','本土品牌'],
+    tagColors:[{bg:'#deedf8',c:'#2e5f8a'},{bg:'#d8f0e4',c:'#3d7a58'},{bg:'#faecd0',c:'#c47f10'}],
+    selling:'台灣在地品牌，強調新鮮現製理念；OPO（sn-2）和乳鐵蛋白是主要配方亮點，乳清蛋白比例高，接近母乳蛋白結構。',
+    keyPoints:[
+      {icon:'🔬', text:'OPO（sn-2）幫助鈣質吸收，改善便便偏硬'},
+      {icon:'🛡️', text:'乳鐵蛋白含量豐富，建立免疫防護'},
+      {icon:'🥛', text:'乳清蛋白比例高，接近母乳60:40比例'},
+    ],
+    note:'台灣製造，新鮮度有管控。部分寶寶對氣味接受度不同，建議申請試喝罐再決定。',
+    channels:'康是美、藥局、媽咪愛',
+  },
+  {
+    id:'abundant', brand:'豐力富 Fernleaf', product:'豐力富金護 nature+',
+    logo:'豐', logoBg:'#0a6b4a', logoColor:'#fff',
+    stage:'stage3', type:'general',
+    price:660, unit:'1500g', tier:'budget',
+    tags:['2倍乳鐵蛋白','海藻DHA','無添加蔗糖'],
+    tagColors:[{bg:'#fce8e8',c:'#b03030'},{bg:'#d8f0e4',c:'#3d7a58'},{bg:'#d8f0e4',c:'#3d7a58'}],
+    selling:'主打2倍乳鐵蛋白+2倍免疫球蛋白的保護力配方，海藻萃取植物性DHA（無腥味），無添加蔗糖及果糖，專利益生菌Bbi。1.5kg大罐，性價比高。',
+    keyPoints:[
+      {icon:'🛡️', text:'雙倍乳鐵蛋白+雙倍免疫球蛋白，保護力強化'},
+      {icon:'🌿', text:'海藻萃取DHA，植物性來源無魚腥味'},
+      {icon:'✅', text:'無添加蔗糖及果糖，成分相對乾淨'},
+    ],
+    note:'1歲後首選之一，尤其適合即將或已進入集體生活的幼兒。大罐裝開封後注意防潮保存。',
+    channels:'部分藥局、線上通路、Costco',
+  },
+  {
+    id:'quaker', brand:'桂格 Quaker', product:'桂格愛力心優護',
+    logo:'桂', logoBg:'#e07000', logoColor:'#fff',
+    stage:'stage3', type:'general',
+    price:850, unit:'800g', tier:'mid',
+    tags:['高HMO','MFGM乳清蛋白','三益菌'],
+    tagColors:[{bg:'#e8e0f4',c:'#6b4a8a'},{bg:'#deedf8',c:'#2e5f8a'},{bg:'#d8f0e4',c:'#3d7a58'}],
+    selling:'HMO 2\'-FL含量在成長奶粉中屬高水平（200mg/份），濃縮乳清蛋白含MFGM+乳鐵蛋白+免疫球蛋白，ABC三益菌配方，無添加蔗糖及棕櫚油。',
+    keyPoints:[
+      {icon:'🌟', text:'HMO 2\'-FL含量高，每份200mg，調整體質'},
+      {icon:'💎', text:'MFGM+乳鐵蛋白+免疫球蛋白，多重保護'},
+      {icon:'🦠', text:'三益菌+日本專利後生元+FOS益生元，腸道全方位'},
+    ],
+    note:'關鍵成分齊全且HMO含量突出，在中價位成長奶粉中整體性價比高。',
+    channels:'全聯、家樂福、康是美、線上通路',
+  },
+  {
+    id:'s26-pt', brand:'惠氏S-26', product:'S-26 鉑臻 A2牛配方 3號',
+    logo:'S', logoBg:'#2a2a2a', logoColor:'#fff',
+    stage:'stage3', type:'a2',
+    price:1280, unit:'900g', tier:'mid',
+    tags:['A2牛','瑞士原裝','雙益生元'],
+    tagColors:[{bg:'#d8f0e4',c:'#3d7a58'},{bg:'#deedf8',c:'#2e5f8a'},{bg:'#e8e0f4',c:'#6b4a8a'}],
+    selling:'瑞士原裝進口，A2牛配方，膽素含量較高，含兩種益生元（雙益生元）。適合希望低敏又有完整配方的1歲以上幼兒。',
+    keyPoints:[
+      {icon:'🐄', text:'A2牛蛋白質，減少部分腸胃不適'},
+      {icon:'🇨🇭', text:'瑞士原裝，雙益生元配方'},
+      {icon:'⚠️', text:'注意：DHA在S-26系列中相對較低'},
+    ],
+    note:'追求高DHA含量的家長需注意，此款DHA低於同系列其他產品。',
+    channels:'全台藥局、婦嬰店',
+  },
+];
+
+// ══════════════════════════════════════
+// DECISION TREE DATA
+// ══════════════════════════════════════
+const TREE = {
+  q1: {
+    id:'q1', step:'STEP 1 / 4',
+    title:'寶寶目前幾歲？',
+    sub:'不同年齡段對配方奶的需求不同，先確認適用階段。',
+    options:[
+      {icon:'👶', title:'0–12個月（1號）', desc:'嬰兒配方，是寶寶的主要營養來源。注意：1號奶粉依法規只能在實體通路購買，不得在網路平台販售。', next:'q2'},
+      {icon:'🧒', title:'1歲以上（3號）', desc:'成長配方，奶粉轉變為「輔助營養」角色，副食品才是主角。', next:'q2b'},
+    ]
+  },
+  q2: {
+    id:'q2', step:'STEP 2 / 4',
+    title:'寶寶目前有什麼狀況？',
+    sub:'從寶寶的實際狀況出發，才能選到最適合的配方方向。',
+    options:[
+      {icon:'😊', title:'正常健康，沒有特別問題', desc:'健康寶寶，想找穩定的日常配方奶。', next:'q3a'},
+      {icon:'🤢', title:'吐奶明顯 / 脹氣 / 腸胃不適', desc:'消化問題是最常見的換奶原因，需先評估成因。', next:'q3b'},
+      {icon:'💩', title:'便秘 / 便便偏硬', desc:'可能與奶粉的脂肪結構或鈣吸收有關。', next:'q3c'},
+      {icon:'🌸', title:'有過敏症狀或家族過敏史', desc:'異膚、濕疹、腸胃過敏反應，需要更謹慎的配方選擇。', next:'q3d'},
+    ]
+  },
+  q2b: {
+    id:'q2b', step:'STEP 2 / 3',
+    title:'1歲後，副食品的攝取狀況如何？',
+    sub:'1歲後奶粉的角色取決於副食品能否補足每日所需營養。',
+    options:[
+      {icon:'🍚', title:'副食品豐富均衡，跟著大人一起吃', desc:'有時間準備均衡原型食物的家庭，不一定需要成長配方奶。', next:'r_fm'},
+      {icon:'⚡', title:'雙薪家庭，副食品較難做到均衡', desc:'沒有充裕時間備餐的情況下，成長配方奶可提供配好的微量營養素。', next:'q3_1yo'},
+      {icon:'🛡️', title:'1歲後想加強保護力（入托或常感冒）', desc:'進入集體生活，接觸病菌多，希望配方奶幫助提升抵抗力。', next:'r_immunity'},
+    ]
+  },
+  q3a: {
+    id:'q3a', step:'STEP 3 / 4',
+    title:'你最優先在意哪個面向？',
+    sub:'健康寶寶的選擇空間最大，依主要需求來縮小範圍。',
+    options:[
+      {icon:'🧠', title:'腦部發育、學習力', desc:'想補充神經節苷脂、MFGM、DHA等益智成分，全方位支持認知發展。', next:'r_brain'},
+      {icon:'🛡️', title:'保護力、免疫力', desc:'入托前後，或希望加強腸道與全身免疫基礎。', next:'r_immunity'},
+      {icon:'💰', title:'均衡配方、CP值優先', desc:'不追求單一成分超高含量，要穩定品質與合理價格。', next:'r_value'},
+      {icon:'🌿', title:'成分簡潔、少添加', desc:'希望配方盡量天然：無蔗糖、無棕櫚油、少抗氧化劑。', next:'r_clean'},
+    ]
+  },
+  q3b: {
+    id:'q3b', step:'STEP 3 / 4',
+    title:'脹氣或吐奶的具體狀況是？',
+    sub:'不同原因對應不同的配方方向。',
+    options:[
+      {icon:'🤱', title:'正在從母乳轉換為配方奶', desc:'母乳轉配方奶初期容易不適應蛋白質結構差異，需要親和性高的配方。', next:'r_transition'},
+      {icon:'⚗️', title:'已在喝配方奶，但腸胃不適持續', desc:'已確認非轉奶問題，可能需要切換蛋白質類型。', next:'r_hydro'},
+      {icon:'🐐', title:'換過水解配方後仍不適應', desc:'一般水解效果不佳，可嘗試不同蛋白質來源（羊奶或A2牛）。', next:'r_altprotein'},
+    ]
+  },
+  q3c: {
+    id:'q3c', step:'STEP 3 / 4',
+    title:'便便問題更多細節？',
+    sub:'不同類型的問題有不同的配方應對方式。',
+    options:[
+      {icon:'🔢', title:'便便偏硬、乾燥，好幾天才大一次', desc:'與棕櫚油在腸道形成鈣皂有關，sn-2 OPO配方可能改善。', next:'r_constipation'},
+      {icon:'💧', title:'便便稀水、拉肚子頻繁', desc:'可能是乳糖不耐、腸道菌叢尚未建立或過敏反應。', next:'r_diarrhea'},
+    ]
+  },
+  q3d: {
+    id:'q3d', step:'STEP 3 / 4',
+    title:'過敏的嚴重程度大概是？',
+    sub:'嚴重過敏請務必先諮詢兒科醫師，以下提供一般方向參考。',
+    options:[
+      {icon:'🌱', title:'輕微：偶爾皮膚疹、家族有過敏史', desc:'以預防為主，降低過敏風險的配方選擇。', next:'r_allergy_mild'},
+      {icon:'⚠️', title:'中等：濕疹較明顯、對蛋白質有反應', desc:'需要水解配方來減少過敏原的刺激。', next:'r_allergy_mid'},
+      {icon:'🚨', title:'嚴重：已確診牛奶蛋白過敏（CMPA）', desc:'屬臨床配方範疇，需醫師診斷開立，不適合自行選購。', next:'r_allergy_severe'},
+    ]
+  },
+  q3_1yo: {
+    id:'q3_1yo', step:'STEP 3 / 3',
+    title:'1歲後成長奶粉的主要考量？',
+    sub:'依據主要需求選擇，更有針對性。',
+    options:[
+      {icon:'🧠', title:'支持認知發展（語言、學習）', desc:'gsMO、MFGM、HMO等成分對1–3歲腦部發育有正面影響。', next:'r_brain'},
+      {icon:'💰', title:'均衡日常、預算合理', desc:'不需要頂級配方，穩定覆蓋每日所需就好。', next:'r_value'},
+      {icon:'🛡️', title:'加強抵抗力（常感冒或已入托）', desc:'乳鐵蛋白、HMO、益生菌為重點成分。', next:'r_immunity'},
+    ]
+  },
+
+  // ── RESULTS ──
+  r_brain: {
+    id:'r_brain', type:'result',
+    headline:'益智全方位配方',
+    desc:'目標是補充神經節苷脂、MFGM、DHA等益智成分，選擇配方全方位覆蓋腦部發育需求的奶粉。',
+    recs:[
+      {rank:1, name:'惠氏啟賦3（藍罐）', sub:'高gsMO + 高DHA + sn-2乳脂，益智成分最齊全', tags:['高端益智'], price:'NT$1,580/900g', tier:'高價段', note:'gsMO含量市場前段，適合預算充足追求全方位益智配方的家庭'},
+      {rank:2, name:'S-26 金幼兒樂3', sub:'S-HMO（含唾液酸）+ 高DHA，性價比良好', tags:['HMO','高DHA'], price:'NT$980/900g', tier:'中價段', note:'DHA含量高，S-HMO含唾液酸，益智成本效益好'},
+      {rank:3, name:'桂格愛力心優護', sub:'高HMO + MFGM乳清蛋白 + 三益菌，關鍵成分齊全', tags:['高HMO','MFGM'], price:'NT$850/800g', tier:'中價段', note:'HMO含量在成長奶粉中突出，整體成分兼顧免疫與益智'},
+    ],
+    warn:'神經節苷脂（gsMO）等成分現已普遍，多個品牌都有添加，不必為了單一成分支付過高溢價。選購前可比較實際含量，而非只看品牌。',
+    note:'寶寶是否接受口感同樣重要，可先申請試喝罐確認接受度再購買整罐。',
+  },
+  r_immunity: {
+    id:'r_immunity', type:'result',
+    headline:'強化保護力配方',
+    desc:'特別適合即將或已進入集體生活、容易感冒，或需要加強腸道與全身免疫基礎的寶寶。',
+    recs:[
+      {rank:1, name:'豐力富金護 nature+', sub:'2倍乳鐵蛋白+2倍免疫球蛋白，無添加蔗糖，海藻DHA', tags:['高乳鐵蛋白','無糖'], price:'NT$660/1500g', tier:'高CP值', note:'乳鐵蛋白含量高、無添加精製糖，且1.5kg大罐價格親民，入托首選之一'},
+      {rank:2, name:'能恩全護', sub:'HMO + 羅伊氏菌，腸道免疫並重', tags:['HMO','益生菌'], price:'NT$1,200/900g', tier:'中高段', note:'醫院推薦品牌，臨床安全導向，免疫支持穩定'},
+      {rank:3, name:'桂格愛力心優護', sub:'高HMO + 乳鐵蛋白 + 三益菌，多重保護', tags:['高HMO','三益菌'], price:'NT$850/800g', tier:'中價段', note:'保護力成分齊全，中價位選擇中性價比高'},
+    ],
+    warn:'益生菌添加在奶粉中，熱水沖泡會降低部分活菌數。若特別重視益生菌效果，可考慮另外補充益生菌滴劑（睡前滴入口腔活菌存活率更高）。',
+    note:'入托的寶寶特別推薦選含高乳鐵蛋白的配方，這是母乳中重要的天然抗菌成分。',
+  },
+  r_value: {
+    id:'r_value', type:'result',
+    headline:'均衡 CP 值配方',
+    desc:'不追求頂級成分，要的是品質穩定、配方均衡、費用合理的日常奶粉。',
+    recs:[
+      {rank:1, name:'明治 Step（各段）', sub:'日本製造，品管嚴格，Q貝設計超便利，均衡基礎配方', tags:['日本品管','便利'], price:'NT$760/800g', tier:'平價段', note:'口感接受度高，Q貝外出攜帶免量匙，適合日常主食'},
+      {rank:2, name:'S-26 金幼兒樂3', sub:'HMO + 高DHA，成熟配方，市場主流選擇', tags:['HMO'], price:'NT$980/900g', tier:'中價段', note:'配方均衡，1歲後的穩定選擇'},
+      {rank:3, name:'豐力富金護（1歲以上）', sub:'1.5kg大罐，CP值高，乳鐵蛋白含量優秀', tags:['超高CP值'], price:'NT$660/1500g', tier:'平價段', note:'1歲以上使用，換算每ml成本極低'},
+    ],
+    warn:'部分藥局會以「成分不夠」「這牌不好」等說法引導消費者選購利潤更高的品牌，建議對照成分表獨立判斷。',
+    note:'奶粉的基礎營養（熱量、蛋白質、脂肪、碳水化合物）都需符合國家標準，各品牌在此沒有本質差異，差異在於附加成分的種類與含量。',
+  },
+  r_clean: {
+    id:'r_clean', type:'result',
+    headline:'成分簡潔少添加',
+    desc:'希望配方盡量天然：無蔗糖、無棕櫚油、少用抗氧化劑，乳粉含量高。',
+    recs:[
+      {rank:1, name:'桂格愛力心優護', sub:'無添加香料、蔗糖與棕櫚油，乳粉含量75%，澳紐乳源', tags:['無添加糖','無棕櫚油'], price:'NT$850/800g', tier:'中價段', note:'台灣市售成長奶粉中成分相對乾淨，關鍵成分又齊全'},
+      {rank:2, name:'豐力富金護', sub:'無添加蔗糖及果糖，海藻DHA，天然導向', tags:['無精製糖'], price:'NT$660/1500g', tier:'平價段', note:'1歲以上使用，成分精簡，無多餘添加糖'},
+      {rank:3, name:'明治', sub:'配方相對簡潔，無多餘添加，日本製造品管嚴格', tags:['配方簡潔'], price:'NT$760/800g', tier:'平價段', note:'成分組成相對單純，接受度高'},
+    ],
+    warn:'蔗糖甜度為乳糖的3倍，果糖為5倍。長期攝取高甜度奶粉可能養成嗜甜習慣，選購時可優先選乳糖為主要糖類的配方。',
+    note:'查看成分表時，成分排序越靠前表示含量越多。乳粉（全脂乳粉/脫脂乳粉）應排在前幾位，蔗糖或果糖越後越好。',
+  },
+  r_transition: {
+    id:'r_transition', type:'result',
+    headline:'母乳銜接配方',
+    desc:'母乳蛋白比例約為乳清:酪蛋白=60:40，選擇接近此比例且親水性佳的配方，有助降低寶寶的不適應感。',
+    recs:[
+      {rank:1, name:'南陽林貝兒', sub:'親水性強、水解技術先進，母乳銜接設計突出', tags:['親水性','母乳銜接'], price:'NT$1,480/800g', tier:'高價段', note:'製程強調親水性，轉換母乳時接受度較高'},
+      {rank:2, name:'啟賦水解系列', sub:'高DHA + sn-2，母乳銜接配方', tags:['水解','sn-2'], price:'NT$1,780/900g', tier:'高價段', note:'配方扎實，適合追求益智成分的母乳轉換需求'},
+      {rank:3, name:'能恩水解', sub:'臨床安全老字號，穩定的水解配方', tags:['水解','臨床'], price:'NT$950/800g', tier:'中價段', note:'預算友善的水解選擇，醫院推薦品牌'},
+    ],
+    warn:'水解配方口感比一般配方差（較苦或偏淡），部分寶寶可能出現厭奶。若寶寶拒喝，可以嘗試少量混入母乳逐步過渡。',
+    note:'寶寶轉換配方奶初期出現短暫不適（排便改變、偶爾不安）是常見現象，通常1–2週後會穩定。若症狀嚴重持續請諮詢醫師。',
+  },
+  r_hydro: {
+    id:'r_hydro', type:'result',
+    headline:'水解配方（持續腸胃不適）',
+    desc:'持續的消化問題需要切換蛋白質類型。水解配方透過切割大分子蛋白降低過敏原，腸胃負擔較輕。',
+    recs:[
+      {rank:1, name:'能恩水解', sub:'德國水解技術，醫院臨床推薦，安全穩定', tags:['水解','臨床'], price:'NT$950/800g', tier:'中價段', note:'醫師最常推薦的水解品牌，適合作為水解配方的第一選擇'},
+      {rank:2, name:'南陽林貝兒', sub:'進階水解技術，親水性強，配方廣度佳', tags:['水解','親水性'], price:'NT$1,480/800g', tier:'高價段', note:'水解效果佳，整體配方成分也較齊全'},
+      {rank:3, name:'亞培心美力親護水解', sub:'HMO + 水解蛋白，免疫與低敏兼顧', tags:['水解','HMO'], price:'NT$1,050/820g', tier:'中價段', note:'含HMO的水解選擇，兼顧免疫需求'},
+    ],
+    warn:'換水解後寶寶如果出現厭奶，原因通常是口感改變（水解配方較苦）。緊急狀況（腹瀉/嚴重嘔吐）就醫後可直接換，健康狀態下換奶直接換即可，不需要一匙一匙換。',
+    note:'如果換過水解後腸胃問題仍持續，可考慮A2牛或羊奶配方，代表問題可能不單純是蛋白質大小的問題。',
+  },
+  r_altprotein: {
+    id:'r_altprotein', type:'result',
+    headline:'替代蛋白質配方（水解無效後）',
+    desc:'一般水解效果不明顯時，代表問題可能不只是蛋白質分子大小，可嘗試不同來源的蛋白質：羊奶或A2牛配方。',
+    recs:[
+      {rank:1, name:'卡洛塔妮（純羊奶配方）', sub:'真正的純山羊乳蛋白，脂肪球細緻，消化負擔小', tags:['純羊奶'], price:'NT$1,400/800g', tier:'高價段', note:'購買前務必確認成分表第一項是「山羊乳粉」，才是真正的純羊奶配方'},
+      {rank:2, name:'能恩極選（A2牛）', sub:'A2型酪蛋白，低敏程度介於水解與一般奶之間', tags:['A2牛'], price:'NT$1,280/800g', tier:'中高段', note:'一般水解不適合後的另一條路徑，A2牛機制不同於水解'},
+      {rank:3, name:'S-26 鉑臻 A2配方', sub:'瑞士原裝A2牛，雙益生元配方', tags:['A2牛','雙益生元'], price:'NT$1,280/900g', tier:'中高段', note:'A2+益生元，適合腸胃敏感但想要成長期完整配方的幼兒'},
+    ],
+    warn:'市面上許多「配方羊奶」的主要成分其實是牛奶蛋白，只是添加部分羊奶成分。對牛奶蛋白過敏的寶寶，這類產品完全無效。選購前必須查看成分表第一項是否為山羊乳粉。',
+    note:'羊奶與A2牛的作用機制不同：羊奶是換不同動物的乳源；A2牛是同樣是牛奶但選用不同酪蛋白類型。可依寶寶反應依序嘗試。',
+  },
+  r_constipation: {
+    id:'r_constipation', type:'result',
+    headline:'改善便秘配方',
+    desc:'便便偏硬可能與奶粉中的棕櫚油有關。棕櫚油消化後的棕櫚酸在腸道與鈣結合形成不溶性「鈣皂」，使便便偏硬且影響鈣吸收。選含sn-2 OPO的配方可有效改善。',
+    recs:[
+      {rank:1, name:'惠氏啟賦（各段）', sub:'sn-2含量高（約32%），遠高於一般植物油配方（10-15%）', tags:['高sn-2'], price:'NT$1,580/900g', tier:'高價段', note:'sn-2含量是市售奶粉中較高的，對便秘問題有針對性'},
+      {rank:2, name:'佑爾康金貝親', sub:'OPO（sn-2）配方，搭配豐富乳鐵蛋白', tags:['sn-2 OPO'], price:'NT$1,050/900g', tier:'中價段', note:'以sn-2為主要特色，性價比合理的中價位選擇'},
+      {rank:3, name:'愛他美（高GOS）', sub:'高GOS在腸道保留水分，不同機制改善便便偏硬', tags:['高GOS'], price:'NT$1,680/800g', tier:'高價段', note:'GOS透過保水機制軟化便便，但部分寶寶可能有頻繁放屁的問題'},
+    ],
+    warn:'愛他美的高GOS可能造成頻繁排氣，兩者改善便秘的機制不同（sn-2是脂肪結構；GOS是腸道保水），可依寶寶反應選擇。',
+    note:'便秘原因多樣，如果換配方後改善有限，也可能需要增加水分攝取量，或諮詢醫師確認是否有其他原因。',
+  },
+  r_diarrhea: {
+    id:'r_diarrhea', type:'result',
+    headline:'腸胃穩定配方（稀便/腹瀉）',
+    desc:'持續水便或腹瀉可能是乳糖不耐受、腸道菌叢尚未建立，或對蛋白質有反應。建議先就醫確認，再調整配方。',
+    recs:[
+      {rank:1, name:'能恩茁悅（低乳糖水解）', sub:'低乳糖 + GOS + FOS，乳糖不耐情況下的穩定選擇', tags:['低乳糖','水解'], price:'NT$1,100/800g', tier:'中高段', note:'能恩系列中乳糖量最低，適合有乳糖不耐症狀的寶寶'},
+      {rank:2, name:'能恩水解（基本款）', sub:'水解蛋白減少腸胃刺激，臨床安全配方', tags:['水解','臨床'], price:'NT$950/800g', tier:'中價段', note:'先確認是蛋白質過敏還是乳糖不耐，再決定是否升級到低乳糖款'},
+      {rank:3, name:'亞培心美力（含益生元）', sub:'益生元幫助腸道菌叢建立，改善消化穩定性', tags:['益生元'], price:'NT$950/820g', tier:'中價段', note:'適合腸道菌叢建立期需要支持的寶寶'},
+    ],
+    warn:'急性腹瀉（特別是伴隨發燒或血便）應立即就醫，不應只靠換奶粉處理。就醫後醫師通常建議直接換，不需要一匙一匙換。',
+    note:'適應新配方初期的軟便通常在1–2週內恢復，不一定需要再換配方。',
+  },
+  r_allergy_mild: {
+    id:'r_allergy_mild', type:'result',
+    headline:'輕度過敏預防配方',
+    desc:'有家族過敏史或輕微過敏反應，以預防為主。A2牛或部分水解配方可降低過敏原刺激。',
+    recs:[
+      {rank:1, name:'能恩極選（A2牛）', sub:'A2低敏+檸檬酸鈣，介於水解和一般奶之間', tags:['A2牛','低敏'], price:'NT$1,280/800g', tier:'中高段', note:'A2是嘗試降低過敏風險的合理第一步，且配方完整'},
+      {rank:2, name:'南陽林貝兒', sub:'水解配方，親水性佳，配方廣泛', tags:['水解','親水性'], price:'NT$1,480/800g', tier:'高價段', note:'想要水解保護又希望成分豐富的高端選擇'},
+      {rank:3, name:'能恩水解（基本款）', sub:'臨床水解配方，過敏預防的安全選擇', tags:['水解','臨床'], price:'NT$950/800g', tier:'中價段', note:'預算友善的預防性水解入門'},
+    ],
+    note:'有過敏家族史但寶寶目前無明顯症狀，選擇水解或A2配方是合理的預防性措施；若寶寶喝一般配方奶完全沒有反應，不一定需要換。',
+    warn:'切勿因預防過敏就一路升級到「最深度水解」，這樣反而可能讓腸道缺乏蛋白質耐受訓練的機會。',
+  },
+  r_allergy_mid: {
+    id:'r_allergy_mid', type:'result',
+    headline:'中度過敏——水解配方',
+    desc:'濕疹明顯或對蛋白質有過敏反應時，水解配方將大分子蛋白切割為小分子，減少過敏原暴露。',
+    recs:[
+      {rank:1, name:'能恩水解系列', sub:'德國水解老字號，臨床安全，醫師首推品牌', tags:['水解','臨床'], price:'NT$950/800g', tier:'中價段', note:'最常見的水解第一選擇，過敏處理的安全基準'},
+      {rank:2, name:'亞培心美力親護水解', sub:'HMO + 水解蛋白，免疫與低敏兼顧', tags:['水解','HMO'], price:'NT$1,050/820g', tier:'中價段', note:'含HMO的水解選擇，在降低過敏的同時也兼顧免疫發展'},
+      {rank:3, name:'南陽林貝兒', sub:'進階水解製程，配方成分廣', tags:['水解','進階'], price:'NT$1,480/800g', tier:'高價段', note:'希望水解配方同時具備豐富功能性成分的高端選擇'},
+    ],
+    tip:'水解程度有差異：「部分水解」主要移除酪蛋白；「深度水解」同時移除β-乳球蛋白。過敏症狀較嚴重者選深度水解效果更好。',
+    warn:'水解奶粉口感偏苦，部分寶寶可能出現厭奶，這是正常現象。若情況嚴重可少量混奶過渡。',
+  },
+  r_allergy_severe: {
+    id:'r_allergy_severe', type:'result',
+    headline:'嚴重過敏——請先就醫',
+    desc:'確診牛奶蛋白過敏（CMPA）需要深度水解或完全水解的臨床醫療配方，這超出一般市售奶粉的範疇，必須由兒科醫師或過敏科醫師評估後開立。',
+    recs:[
+      {rank:1, name:'請先就醫', sub:'嚴重牛奶蛋白過敏需要臨床配方（如完全水解配方），不適合自行選購市售部分水解奶粉', tags:['就醫優先'], price:'—', tier:'醫療配方', note:'此處不提供品牌建議，請遵醫囑'},
+    ],
+    warn:'市售「部分水解」奶粉對嚴重牛奶蛋白過敏的寶寶效果不足。嚴重過敏需要的是「完全水解」或「胺基酸配方」的臨床特殊醫療用途食品，必須在醫師指導下使用。',
+    note:'確認過敏嚴重程度後，醫師通常會建議特定的臨床配方奶並追蹤過敏反應，這比自行嘗試市售品牌更安全有效。',
+  },
+  r_fm: {
+    id:'r_fm', type:'result',
+    headline:'副食品充足→可換全脂奶粉或鮮乳',
+    desc:'1歲後副食品能提供均衡營養時，不需要成長配方奶的複雜配方，換成全脂奶粉或鮮乳是合理且省錢的選擇。',
+    recs:[
+      {rank:1, name:'豐力富 / 克寧（全脂奶粉）', sub:'純全脂奶粉，提供基礎乳蛋白、脂肪與鈣質', tags:['全脂奶粉'], price:'NT$300–500/800g', tier:'最平價', note:'注意：選「全脂奶粉」，不要選「高鈣全家人」或其他成人配方'},
+      {rank:2, name:'鮮乳（純鮮乳）', sub:'最天然的選擇，前提是確認是純鮮乳', tags:['鮮乳'], price:'每日鮮購', tier:'天然', note:'需確認是「鮮乳」（短效期）而非「保久乳」或「調味乳」'},
+    ],
+    warn:'「高鈣全家人」是針對成人設計的配方，鈣磷比例不適合幼兒，不可用來替代幼兒奶粉。市面上容易混淆，購買前務必確認產品標示。',
+    note:'鮮乳與保久乳的最大差異是保存方式：鮮乳需冷藏、效期短（1–2週）；保久乳在室溫保存，風味與成分有所不同。選擇鮮乳要確認是「全脂鮮乳」非調味乳。',
+  },
+};
+
+// ══════════════════════════════════════
+// STATE
+// ══════════════════════════════════════
+let breadcrumbs = [];
+let currentNode = 'q1';
+
+// ══════════════════════════════════════
+// NAV
+// ══════════════════════════════════════
+function switchSection(id, btn) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav-pill').forEach(b => b.classList.remove('active'));
+  document.getElementById('section-' + id).classList.add('active');
+  btn.classList.add('active');
+}
+
+// ══════════════════════════════════════
+// DECISION TREE
+// ══════════════════════════════════════
+function renderDecision() {
+  const container = document.getElementById('decision-tree');
+  container.innerHTML = '';
+
+  if (breadcrumbs.length > 0) {
+    const bc = document.createElement('div');
+    bc.className = 'breadcrumb';
+    breadcrumbs.forEach((b, i) => {
+      if (i > 0) bc.innerHTML += '<span style="background:none;padding:0;color:var(--muted)">›</span>';
+      bc.innerHTML += `<span${i === breadcrumbs.length - 1 ? ' class="active"' : ''}>${b}</span>`;
+    });
+    bc.innerHTML += `<button onclick="restartTree()" style="margin-left:auto;padding:4px 10px;border-radius:6px;border:1px solid var(--line);background:#fff;font-size:11px;font-weight:700;color:var(--muted);cursor:pointer;font-family:'Noto Sans TC',sans-serif">重新開始</button>`;
+    container.appendChild(bc);
+  }
+
+  const node = TREE[currentNode];
+  if (!node) return;
+  node.type === 'result' ? renderResult(container, node) : renderQuestion(container, node);
+}
+
+function renderQuestion(container, node) {
+  const card = document.createElement('div');
+  card.className = 'q-card';
+  card.innerHTML = `
+    <div class="q-step-label">${node.step}</div>
+    <div class="q-title">${node.title}</div>
+    <div class="q-subtitle">${node.sub}</div>
+    <div class="q-options">
+      ${node.options.map(opt => `
+        <button class="q-option" onclick="chooseOption('${opt.next}','${opt.title.replace(/'/g, "\\'")}')">
+          <span class="q-opt-icon">${opt.icon}</span>
+          <div>
+            <div class="q-opt-title">${opt.title}</div>
+            <div class="q-opt-desc">${opt.desc}</div>
+          </div>
+        </button>`).join('')}
+    </div>`;
+  container.appendChild(card);
+}
+
+function renderResult(container, node) {
+  const tierStyle = t => ({
+    '高價段': 'background:#fce8e8;color:#b03030',
+    '高端益智': 'background:#fce8e8;color:#b03030',
+    '中高段': 'background:#faecd0;color:#c47f10',
+    '中價段': 'background:#faecd0;color:#c47f10',
+    '平價段': 'background:#d8f0e4;color:#3d7a58',
+    '超高CP值': 'background:#d8f0e4;color:#3d7a58',
+    '高CP值': 'background:#d8f0e4;color:#3d7a58',
+    '最平價': 'background:#d8f0e4;color:#3d7a58',
+    '天然': 'background:#d8f0e4;color:#3d7a58',
+    '醫療配方': 'background:#e8e0f4;color:#6b4a8a',
+  }[t] || 'background:var(--paper2);color:var(--muted)');
+
+  const div = document.createElement('div');
+  div.className = 'result-container';
+  div.innerHTML = `
+    <div class="result-header">
+      <div class="result-tag">推薦方向</div>
+      <div class="result-headline">${node.headline}</div>
+      <div class="result-desc">${node.desc}</div>
+    </div>
+    <div class="result-body">
+      <div class="rec-brands-title">配方品牌參考</div>
+      <div class="brand-list">
+        ${node.recs.map(r => `
+          <div class="brand-card">
+            <div class="brand-rank r${r.rank}">${r.rank}</div>
+            <div style="flex:1">
+              <div class="brand-name">${r.name}</div>
+              <div class="brand-sub">${r.sub}</div>
+              <div class="brand-tags">
+                ${r.tags.map(t => `<span class="brand-tag" style="background:var(--tag-bg);color:var(--mid)">${t}</span>`).join('')}
+                <span class="brand-tag" style="background:var(--paper2);color:var(--muted)">${r.price}</span>
+                <span class="brand-tag" style="${tierStyle(r.tier)}">${r.tier}</span>
+              </div>
+              ${r.note ? `<div class="brand-note" style="margin-top:4px;font-size:11px;color:var(--muted)">💡 ${r.note}</div>` : ''}
+            </div>
+          </div>`).join('')}
+      </div>
+
+      ${node.warn ? `<div class="info-box warn"><strong>注意事項：</strong>${node.warn}</div>` : ''}
+      ${node.tip ? `<div class="info-box tip"><strong>選購建議：</strong>${node.tip}</div>` : ''}
+      ${node.note ? `<div class="info-box note">${node.note}</div>` : ''}
+
+      <button class="restart-btn" onclick="restartTree()">↩ 重新開始</button>
+    </div>`;
+  container.appendChild(div);
+}
+
+function chooseOption(next, label) {
+  breadcrumbs.push(label.length > 14 ? label.substring(0, 14) + '…' : label);
+  currentNode = next;
+  renderDecision();
+  document.getElementById('decision-tree').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function restartTree() {
+  breadcrumbs = [];
+  currentNode = 'q1';
+  renderDecision();
+}
+
+// ══════════════════════════════════════
+// BRANDS
+// ══════════════════════════════════════
+let brandFilter = 'all';
+function filterBrands(btn) {
+  brandFilter = btn.dataset.filter;
+  document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderBrands();
+}
+
+function renderBrands() {
+  const grid = document.getElementById('brands-grid');
+  const items = BRANDS.filter(b => {
+    if (brandFilter === 'all') return true;
+    if (['general','hydrolyzed','a2','goat'].includes(brandFilter)) return b.type === brandFilter;
+    if (brandFilter === 'stage1') return b.stage === 'stage1';
+    if (brandFilter === 'stage3') return b.stage === 'stage3';
+    return true;
+  });
+
+  if (!items.length) {
+    grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:40px;color:var(--muted)">無符合條件的品牌</div>';
+    return;
+  }
+
+  const tierStyle = t => ({ budget: 'background:#d8f0e4;color:#3d7a58', mid: 'background:#faecd0;color:#c47f10', premium: 'background:#fce8e8;color:#b03030' }[t] || '');
+  const tierLabel = t => ({ budget: '平價段', mid: '中價段', premium: '高價段' }[t] || '');
+
+  grid.innerHTML = items.map(b => `
+    <div class="db-card">
+      <div class="db-card-head">
+        <div class="db-brand-row">
+          <div class="db-brand-logo" style="background:${b.logoBg};color:${b.logoColor}">${b.logo}</div>
+          <div>
+            <div class="db-brand-label">${b.brand}</div>
+            <div class="db-product-name">${b.product}</div>
+          </div>
+        </div>
+        <div class="db-tags">
+          ${b.tags.map((t, i) => `<span class="db-tag" style="background:${b.tagColors[i]?.bg||'var(--tag-bg)'};color:${b.tagColors[i]?.c||'var(--mid)'}">${t}</span>`).join('')}
+        </div>
+      </div>
+      <div class="db-card-body">
+        <div class="db-sec-label">主要特色</div>
+        <div class="db-selling">${b.selling}</div>
+        <div class="db-sec-label">選購重點</div>
+        <div class="db-key-points">
+          ${b.keyPoints.map(p => `<div class="db-key-point"><span class="db-key-icon">${p.icon}</span><span>${p.text}</span></div>`).join('')}
+        </div>
+        ${b.note ? `<div class="info-box note" style="margin-bottom:10px;font-size:12px">${b.note}</div>` : ''}
+        <div class="db-price-row">
+          <div class="db-price">NT$${b.price.toLocaleString()} <small>/${b.unit}</small></div>
+          <span class="db-tier" style="${tierStyle(b.tier)}">${tierLabel(b.tier)}</span>
+        </div>
+        <div style="font-size:11px;color:var(--muted);margin-top:5px">📍 ${b.channels}</div>
+      </div>
+    </div>`).join('');
+}
+
+// ══════════════════════════════════════
+// KNOWLEDGE
+// ══════════════════════════════════════
+let knowCat = '全部';
+function renderKnowCats() {
+  document.getElementById('know-cats').innerHTML = KNOW_CATS.map(c =>
+    `<button class="know-cat${c === '全部' ? ' active' : ''}" onclick="filterKnow('${c}',this)">${c}</button>`
+  ).join('');
+}
+function filterKnow(cat, btn) {
+  knowCat = cat;
+  document.querySelectorAll('.know-cat').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderKnowledge();
+}
+function renderKnowledge() {
+  const items = knowCat === '全部' ? KNOWLEDGE : KNOWLEDGE.filter(k => k.cat === knowCat);
+  document.getElementById('know-grid').innerHTML = items.map(k => `
+    <div class="know-card" onclick="toggleKnow(this)">
+      <div class="know-head">
+        <div class="know-icon" style="background:${k.bg}">${k.icon}</div>
+        <div class="know-title">${k.name}</div>
+        <span class="know-cat-badge" style="background:${k.catBg};color:${k.catColor}">${k.cat}</span>
+        <div class="know-arrow">▼</div>
+      </div>
+      <div class="know-detail">
+        <div class="know-body">${k.body.replace(/\n/g,'<br>')}</div>
+        ${k.warn ? `<div class="info-box warn" style="font-size:12px"><strong>注意：</strong>${k.warn}</div>` : ''}
+        ${k.tip ? `<div class="info-box tip" style="font-size:12px"><strong>建議：</strong>${k.tip}</div>` : ''}
+        <div class="know-chips">
+          ${k.chips.map(c => `<span class="know-chip" style="background:${k.chipBg};color:${k.chipColor}">${c}</span>`).join('')}
+        </div>
+      </div>
+    </div>`).join('');
+}
+function toggleKnow(card) { card.classList.toggle('open'); }
+
+// ══════════════════════════════════════
+// INIT
+// ══════════════════════════════════════
+document.addEventListener('DOMContentLoaded', () => {
+  renderDecision();
+  renderBrands();
+  renderKnowCats();
+  renderKnowledge();
+});
+</script>
+</body>
+</html>
